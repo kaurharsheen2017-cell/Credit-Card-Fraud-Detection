@@ -1,0 +1,10 @@
+venv/
+model/
+models/
+data/
+notebook/
+__pycache__/
+*.pkl
+*.csv
+*.joblib
+*.pyc
